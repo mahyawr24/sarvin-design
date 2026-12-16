@@ -12,8 +12,19 @@ async function loadPortfolio() {
     const portfolioContainer = document.getElementById("portfolio-grid");
 
     if (featuredContainer) {
-      const featuredItems = data.portfolio.filter((item) => item.featured);
-      renderPortfolio(featuredItems, featuredContainer);
+      const shuffledItems = [...data.portfolio];
+
+      for (let i = shuffledItems.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [shuffledItems[i], shuffledItems[j]] = [
+          shuffledItems[j],
+          shuffledItems[i],
+        ];
+      }
+
+      const randomItems = shuffledItems.slice(0, 3);
+
+      renderPortfolio(randomItems, featuredContainer);
     }
 
     if (portfolioContainer) {

@@ -62,43 +62,104 @@
       "image": "assets/images/Sample9.png",
       "featured": false,
       "category": "evening-dress"
-    
-  }
-,
-{
-  "id": 10,
-  "title": "Sample 10",
-  "image": "assets/images/Sample10.png",
-  "featured": false,
-  "category": "evening-dress"
-},
-{
-  "id": 11,
-  "title": "Sample 11",
-  "image": "assets/images/Sample11.png",
-  "featured": false,
-  "category": "evening-dress"
-},
-{
-  "id": 12,
-  "title": "Sample 12",
-  "image": "assets/images/Sample12.png",
-  "featured": false,
-  "category": "evening-dress"
-},
-{
-  "id": 13,
-  "title": "Sample 13",
-  "image": "assets/images/Sample13.png",
-  "featured": false,
-  "category": "evening-dress"
-},
-{
-  "id": 14,
-  "title": "Sample 14",
-  "image": "assets/images/Sample14.png",
-  "featured": false,
-  "category": "evening-dress"
-}
- ]
+    },
+    {
+      "id": 10,
+      "title": "Sample 10",
+      "image": "assets/images/Sample10.png",
+      "featured": false,
+      "category": "evening-dress"
+    },
+    {
+      "id": 11,
+      "title": "Sample 11",
+      "image": "assets/images/Sample11.png",
+      "featured": false,
+      "category": "evening-dress"
+    },
+    {
+      "id": 12,
+      "title": "Sample 12",
+      "image": "assets/images/Sample12.png",
+      "featured": false,
+      "category": "evening-dress"
+    },
+    {
+      "id": 13,
+      "title": "Sample 13",
+      "image": "assets/images/Sample13.png",
+      "featured": false,
+      "category": "evening-dress"
+    },
+    {
+      "id": 14,
+      "title": "Sample 14",
+      "image": "assets/images/Sample14.png",
+      "featured": false,
+      "category": "evening-dress"
+    },
+    {
+      "id": 15,
+      "title": "Sample 15",
+      "image": "assets/images/Sample15.png",
+      "featured": false,
+      "category": "evening-dress"
+    },
+    {
+      "id": 16,
+      "title": "Sample 16",
+      "image": "assets/images/Sample16.png",
+      "featured": false,
+      "category": "evening-dress"
+    },
+    {
+      "id": 17,
+      "title": "Sample 17",
+      "image": "assets/images/Sample17.png",
+      "featured": false,
+      "category": "evening-dress"
+    },
+    {
+      "id": 18,
+      "title": "Sample 18",
+      "image": "assets/images/Sample18.png",
+      "featured": false,
+      "category": "evening-dress"
+    },
+    {
+      "id": 19,
+      "title": "Sample 19",
+      "image": "assets/images/Sample19.png",
+      "featured": false,
+      "category": "evening-dress"
+    },
+    {
+      "id": 20,
+      "title": "Sample 20",
+      "image": "assets/images/Sample20.png",
+      "featured": false,
+      "category": "evening-dress"
+    },
+    {
+      "id": 21,
+      "title": "Sample 21",
+      "image": "assets/images/Sample21.png",
+      "featured": false,
+      "category": "evening-dress"
+    },
+    {
+      "id": 22,
+      "title": "Sample 22",
+      "image": "assets/images/Sample22.png",
+      "featured": false,
+      "category": "evening-dress"
+    },
+    {
+      "id": 23,
+      "title": "Sample 23",
+      "image": "assets/images/Sample23.png",
+      "featured": false,
+      "category": "evening-dress"
+    }
+  ]
 }
