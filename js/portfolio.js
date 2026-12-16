@@ -30,14 +30,9 @@ function renderPortfolio(items, container) {
       (item) => `
     <a href="portfolio.html" class="collection-card">
       <img src="${item.image}" alt="${item.title}">
-      <div class="collection-info">
-        <h3>${item.title}</h3>
-        <span>مشاهده مجموعه</span>
-      </div>
     </a>
   `,
     )
     .join("");
 }
-
 loadPortfolio();
