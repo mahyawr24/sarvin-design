@@ -135,30 +135,68 @@ body {
 
 .hero {
   position: relative;
-
   width: 100%;
   min-height: 100svh;
+  overflow: hidden;
+}
 
-  background-image:
-    linear-gradient(to left, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.05)),
-    url("../assets/images/Hero.png");
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-position: center center;
+.hero-slides {
+  position: relative;
+  width: 100%;
+  min-height: 100svh;
+}
+
+.hero-slide {
+  position: absolute;
+  inset: 0;
   display: flex;
   align-items: center;
-
   padding: 150px 10% 80px;
+
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 1s ease,
+    visibility 1s ease;
+}
+
+.hero-slide.active {
+  opacity: 1;
+  visibility: visible;
+  z-index: 1;
+}
+
+.hero-slide img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: -2;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to left,
+    rgba(0, 0, 0, 0.65),
+    rgba(0, 0, 0, 0.05)
+  );
+  z-index: -1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 550px;
+  color: #ffffff;
 }
 
 /* ========================================
    5. HERO CONTENT
 ======================================== */
-
-.hero-content {
-  max-width: 550px;
-  color: #ffffff;
-}
 
 .hero-subtitle {
   font-size: 13px;
@@ -204,8 +242,58 @@ body {
 }
 
 /* ========================================
-   7. COLLECTIONS SECTION
+   7. HERO SLIDER CONTROLS
 ======================================== */
+
+.hero-controls {
+  position: absolute;
+  bottom: 45px;
+  left: 10%;
+  z-index: 5;
+
+  display: flex;
+  gap: 12px;
+}
+
+.hero-controls button {
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  background: transparent;
+  color: #ffffff;
+
+  font-family: sans-serif;
+  font-size: 30px;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.hero-controls button:hover {
+  background: #c5a572;
+  border-color: #c5a572;
+  color: #252525;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .hero-controls {
+    bottom: 25px;
+    left: 7%;
+  }
+
+  .hero-controls button {
+    width: 42px;
+    height: 42px;
+    font-size: 26px;
+  }
+}
 
 .collections {
   width: 100%;
@@ -395,14 +483,18 @@ body {
 
 .features-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 60px;
   margin-top: 75px;
+  width: 100%;
+  min-width: 0;
 }
 
 .feature-item {
   text-align: center;
   padding: 20px;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 /* Feature Number */
@@ -1167,12 +1259,10 @@ body {
 }
 
 /* Homepage Hero - Mobile */
-
-@media (max-width: 768px) {
-  .hero {
+@media (max-width: 600px) {
+  .hero-slide {
     min-height: 100svh;
     padding: 120px 7% 60px;
-    background-position: center center;
   }
 
   .hero-content {
@@ -1209,7 +1299,7 @@ body {
   }
 
   .features-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 35px;
     margin-top: 40px;
   }
