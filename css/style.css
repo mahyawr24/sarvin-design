@@ -293,6 +293,21 @@ body {
     height: 42px;
     font-size: 26px;
   }
+
+  /* Hero 1 */
+  .hero-slide:nth-child(1) img {
+    object-position: 40% center;
+  }
+
+  /* Hero 2 */
+  .hero-slide:nth-child(2) img {
+    object-position: 45% center;
+  }
+
+  /* Hero 3 */
+  .hero-slide:nth-child(3) img {
+    object-position: 52% center;
+  }
 }
 
 .collections {
