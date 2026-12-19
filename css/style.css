@@ -1413,3 +1413,92 @@ body {
     height: 350px;
   }
 }
+
+/* ========================================
+   HANDCRAFT PAGE
+======================================== */
+
+/* Page Background */
+
+.handcraft-page {
+  background-color: #c5a572;
+  color: #252525;
+}
+
+/* Header */
+
+.handcraft-page .site-header {
+  position: relative;
+  background-color: #252525;
+  color: #f0ebe1;
+}
+
+.handcraft-page .main-nav a {
+  color: #f0ebe1;
+}
+
+.handcraft-page .main-nav a:hover,
+.handcraft-page .main-nav a.active {
+  color: #c5a572;
+}
+
+/* Hero Section */
+
+.handcraft-main {
+  width: 100%;
+}
+
+.handcraft-hero {
+  min-height: 520px;
+  padding: 110px 10% 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.handcraft-subtitle {
+  font-size: 13px;
+  letter-spacing: 4px;
+  margin-bottom: 25px;
+  font-weight: 500;
+}
+
+.handcraft-hero h1 {
+  font-size: clamp(42px, 6vw, 76px);
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.handcraft-description {
+  max-width: 600px;
+  font-size: 17px;
+  line-height: 2.2;
+  color: #38332b;
+}
+
+/* Categories Section */
+
+.handcraft-categories {
+  padding: 90px 8% 120px;
+  background-color: #f0ebe1;
+  border-radius: 50px 50px 0 0;
+}
+
+.handcraft-heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.handcraft-heading p {
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #9b7945;
+  margin-bottom: 15px;
+}
+
+.handcraft-heading h2 {
+  font-size: 36px;
+  margin: 0;
+}
